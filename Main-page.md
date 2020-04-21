@@ -7,21 +7,13 @@ First, after importing photos with poor image quality from the user's mobile dev
 
 1.Calibrate low-quality photos in high-definition through the application we made.
 
--I came up with this application because I wanted to change the stale pictures to high-definition more easily and easily.
+- We came up with this application because We wanted to change the stale pictures to high-definition more easily and easily.
 
--You have to scan, upload, change and download again to make this process cumbersome. 
+- Scanning and uploading processes in a computer environment can be conveniently used in a mobile environment. 
 
--Apps with these technologies are rare, and the functions are poor, so the results are not good.
+- Apps with these technologies are rare, and the functions are poor, so the results are not good.
 
-2.The ability to reset size may be added.
-
-3.In addition to storing it in a terminal, the app itself can add features that can be shared on SNS.
-
-4.In the camera function, the function can be added to immediately convert photos taken into high-definition by magnifying them as much as possible.
-
-- As a virtualization technology, it's not just about photos, but it's about zooming in as much as possible from camera functions to high definition. 
-
-5. The ability to change the black-and-white picture into color may be added.
+2. The ability to change the black-and-white picture into color may be added.
 
 - Adds the ability to colorize black-and-white photos using network models with new conversion technologies
 
