@@ -5,17 +5,43 @@ First, after importing photos with poor image quality from the user's mobile dev
 
 ## 2. Key features
 
-* 딥러닝을 통하여 미리 학습된 신경망에서 사전훈련된 가중치가 저장되어있는 PT파일을 추출하여 이를 안드로이드 환경으로 이식할 겁니다. 이러한 네트워크 모델이 안드로이드 환경에서 동작할 수 있도록 모듈을 사용할 것이며
-* 또, 이러한 기술을 단계별로 정리하고, UI을 통하여 사진을 입력받고 처리하여 출력하도록 구현할 것입니다.
+1.Calibrate low-quality photos in high-definition through the application we made.
 
+-I came up with this application because I wanted to change the stale pictures to high-definition more easily and easily.
+
+-You have to scan, upload, change and download again to make this process cumbersome. 
+
+-Apps with these technologies are rare, and the functions are poor, so the results are not good.
+
+2.The ability to reset size may be added.
+
+3.In addition to storing it in a terminal, the app itself can add features that can be shared on SNS.
+
+4.In the camera function, the function can be added to immediately convert photos taken into high-definition by magnifying them as much as possible.
+
+- As a virtualization technology, it's not just about photos, but it's about zooming in as much as possible from camera functions to high definition. 
+
+5. The ability to change the black-and-white picture into color may be added.
+
+- Adds the ability to colorize black-and-white photos using network models with new conversion technologies
 
 ## 3. Technology used
 
 >GAN - https://arxiv.org/abs/1609.04802v5
 
+- Deep learning will run a pre-learned neural network within a mobile environment to convert images to high resolution.
+
+- Through deep learning, we will extract PT files containing pre-trained weights from pre-learned neural networks and transplant them into the Android environment. Modules will be used to enable these network models to work in Android environments.
+
 >Pytorch - https://pytorch.org/
 
+- Since the network model itself works through Python, we will use the pytorch android module to work in the java language environment within the android.
+
+- Pytorch Android is a model that allows you to handle learned models made in Python environments.
+
 >Pytorch Android - https://pytorch.org/mobile/android/
+
+- We use this to use a pre-learned model within Android.
 
 ## 4. [Timeline](https://github.com/MP-TermProject/SuperResolution/wiki/Timeline)
 
@@ -23,24 +49,19 @@ First, after importing photos with poor image quality from the user's mobile dev
 
 <pre><code>Kim, jeongmin
  - Github : https://github.com/kjm04175
+ - Made Deep Learning part
  - E-mail : kjm04175@naver.com
- - Deep Learning GAN
- - Apply Modules on Python
 </pre></code>
 <pre><code>Lee, chaehyeon
  - Github : https://github.com/chlee1001
+ - Manage
  - E-mail : chlee1001@naver.com
- - Manage Github
- - Apply Modules on Android
 </pre></code>
 <pre><code>Jang, hwijun
  - Github : https://github.com/201635848
  - E-mail : law9560@gmail.com
- - Control a function
- - Documentaion
 </pre></code>
 <pre><code>Seo, dongik
  - Github : https://github.com/DongIk97
  - E-mail : ikmin7373@naver.com
- - Mobile UI programming
 </pre></code>
