@@ -54,8 +54,8 @@ First, after importing photos with poor image quality from the user's mobile dev
 </pre></code>
 <pre><code>Lee, chaehyeon
  - Apply module on android
- - Github : https://github.com/chlee1001
  - Manage Github
+ - Github : https://github.com/chlee1001
  - E-mail : chlee1001@naver.com
 </pre></code>
 <pre><code>Jang, hwijun
