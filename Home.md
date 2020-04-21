@@ -1,3 +1,7 @@
-Welcome to the SuperResolution wiki! 
+##Welcome to the SuperResolution wiki! 
 
-## [Schedule](https://github.com/MP-TermProject/SuperResolution/wiki/Schedule)
+##![logo]()
+
+[화질구지](https://github.com/MP_TermProject/SuperResolution)
+
+## [Schedule](https://github.com/MP-TermProject/SuperResolution/wiki/Main-page)
