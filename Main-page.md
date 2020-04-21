@@ -15,17 +15,10 @@ Calibrate low-quality photos in high-definition through the application we made.
 
 >GAN - https://arxiv.org/abs/1609.04802v5
 
-- Deep learning will run a pre-learned neural network within a mobile environment to convert images to high resolution.
-- Through deep learning, we will extract PT files containing pre-trained weights from pre-learned neural networks and transplant them into the Android environment. Modules will be used to enable these network models to work in Android environments.
-
 >Pytorch - https://pytorch.org/
-
-- Since the network model itself works through Python, we will use the pytorch android module to work in the java language environment within the android.
-- Pytorch Android is a model that allows you to handle learned models made in Python environments.
 
 >Pytorch Android - https://pytorch.org/mobile/android/
 
-- We use this to use a pre-learned model within Android.
 
 ## 4. [Timeline](https://github.com/MP-TermProject/SuperResolution/wiki/Timeline)
 
