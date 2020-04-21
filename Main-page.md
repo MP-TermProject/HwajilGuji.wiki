@@ -1,7 +1,8 @@
 ## 1. Description
 
-The main goal of the project is to create an app with Super Resolution.
-First, after importing photos with poor image quality from the user's mobile device into the app environment, the app itself shows the improved image file through the deep learning model learned in advance, and allows the user to save these results.
+The main purpose of this project is to create an app that will convert low quality photos to high resolution.
+
+Our app retrieves poor quality photos (such as pre-stored images or images taken through the camera) on the user's mobile device. The loaded image is transformed into an improved image through the pre-learned deep learning model of the app itself, without going through another device.
 
 ## 2. Key features
 
