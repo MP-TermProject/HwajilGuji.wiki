@@ -48,20 +48,24 @@ First, after importing photos with poor image quality from the user's mobile dev
 ## 5. Team Member
 
 <pre><code>Kim, jeongmin
- - Github : https://github.com/kjm04175
  - Made Deep Learning part
+ - Github : https://github.com/kjm04175
  - E-mail : kjm04175@naver.com
 </pre></code>
 <pre><code>Lee, chaehyeon
+ - Apply module on android
  - Github : https://github.com/chlee1001
- - Manage
+ - Manage Github
  - E-mail : chlee1001@naver.com
 </pre></code>
 <pre><code>Jang, hwijun
+ - APP structure design
+ - Documentation (proposal, final report)
  - Github : https://github.com/201635848
  - E-mail : law9560@gmail.com
 </pre></code>
 <pre><code>Seo, dongik
+ - UI programming
  - Github : https://github.com/DongIk97
  - E-mail : ikmin7373@naver.com
 </pre></code>
