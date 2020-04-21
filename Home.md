@@ -1,7 +1,5 @@
 ##Welcome to the SuperResolution wiki! 
 
-##![logo]()
 
-[화질구지](https://github.com/MP_TermProject/SuperResolution)
+##[화질구지](https://github.com/MP-TermProject/SuperResolution/wiki/Home/_edit)
 
-## [Schedule](https://github.com/MP-TermProject/SuperResolution/wiki/Main-page)
