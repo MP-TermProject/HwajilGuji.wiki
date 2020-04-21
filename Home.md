@@ -1,5 +1,5 @@
 ## Welcome to the SuperResolution wiki! 
-https://user-images.githubusercontent.com/30641096/79850510-04e16180-83ff-11ea-96e9-a21c2e571ae6.jpg<br>
+[logo]https://user-images.githubusercontent.com/30641096/79850510-04e16180-83ff-11ea-96e9-a21c2e571ae6.jpg<br>
 https://user-images.githubusercontent.com/30641096/79850486-fd21bd00-83fe-11ea-93eb-7615f4ffd436.jpg
 
 
