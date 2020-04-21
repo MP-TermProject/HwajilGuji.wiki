@@ -11,7 +11,7 @@ advantages
 
 ## 4. Demo
 
-## 5. Timeline
+## 5. [Timeline](https://github.com/MP-TermProject/SuperResolution/wiki/Timeline)
 
 ## 6. Team Member
 
