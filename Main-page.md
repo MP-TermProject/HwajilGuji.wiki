@@ -5,30 +5,22 @@ First, after importing photos with poor image quality from the user's mobile dev
 
 ## 2. Key features
 
-1.Calibrate low-quality photos in high-definition through the application we made.
+Calibrate low-quality photos in high-definition through the application we made.
 
-- We came up with this application because We wanted to change the stale pictures to high-definition more easily and easily.
-
-- Scanning and uploading processes in a computer environment can be conveniently used in a mobile environment. 
-
-- Apps with these technologies are rare, and the functions are poor, so the results are not good.
-
-2. The ability to change the black-and-white picture into color may be added.
-
-- Adds the ability to colorize black-and-white photos using network models with new conversion technologies
+> - We came up with this application because We wanted to change the stale pictures to high-definition more easily and easily.
+> - Scanning and uploading processes in a computer environment can be conveniently used in a mobile environment. 
+> - Apps with these technologies are rare, and the functions are poor, so the results are not good.
 
 ## 3. Technology used
 
 >GAN - https://arxiv.org/abs/1609.04802v5
 
 - Deep learning will run a pre-learned neural network within a mobile environment to convert images to high resolution.
-
 - Through deep learning, we will extract PT files containing pre-trained weights from pre-learned neural networks and transplant them into the Android environment. Modules will be used to enable these network models to work in Android environments.
 
 >Pytorch - https://pytorch.org/
 
 - Since the network model itself works through Python, we will use the pytorch android module to work in the java language environment within the android.
-
 - Pytorch Android is a model that allows you to handle learned models made in Python environments.
 
 >Pytorch Android - https://pytorch.org/mobile/android/
