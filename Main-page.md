@@ -11,9 +11,11 @@ First, after importing photos with poor image quality from the user's mobile dev
 
 ## 3. Technology used
 
->>GAN - https://arxiv.org/abs/1609.04802v5
->>Pytorch - https://pytorch.org/
->>Pytorch Android - https://pytorch.org/mobile/android/
+>GAN - https://arxiv.org/abs/1609.04802v5
+
+>Pytorch - https://pytorch.org/
+
+>Pytorch Android - https://pytorch.org/mobile/android/
 
 ## 4. [Timeline](https://github.com/MP-TermProject/SuperResolution/wiki/Timeline)
 
