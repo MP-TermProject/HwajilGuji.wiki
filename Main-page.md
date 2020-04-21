@@ -23,19 +23,24 @@ First, after importing photos with poor image quality from the user's mobile dev
 
 <pre><code>Kim, jeongmin
  - Github : https://github.com/kjm04175
- - Made Deep Learning part
  - E-mail : kjm04175@naver.com
+ - Deep Learning GAN
+ - Apply Modules on Python
 </pre></code>
 <pre><code>Lee, chaehyeon
  - Github : https://github.com/chlee1001
- - Manage
  - E-mail : chlee1001@naver.com
+ - Manage Github
+ - Apply Modules on Android
 </pre></code>
 <pre><code>Jang, hwijun
  - Github : https://github.com/201635848
  - E-mail : law9560@gmail.com
+ - Control a function
+ - Documentaion
 </pre></code>
 <pre><code>Seo, dongik
  - Github : https://github.com/DongIk97
  - E-mail : ikmin7373@naver.com
+ - Mobile UI programming
 </pre></code>
