@@ -60,7 +60,7 @@ First, after importing photos with poor image quality from the user's mobile dev
 </pre></code>
 <pre><code>Jang, hwijun
  - APP structure design
- - Documentation (wiki, proposal, final report)
+ - Documentation (wiki, proposal, final report, presentation)
  - Github : https://github.com/201635848
  - E-mail : law9560@gmail.com
 </pre></code>
