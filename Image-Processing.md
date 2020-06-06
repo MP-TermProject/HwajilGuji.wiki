@@ -47,3 +47,10 @@ With the use of SomeView, 'HwajilGuji' can provide in-depth image editing beyond
 This Custom View saves the location touched by the user in the form of Point and draws the Path.
 Then, the user creates a polygon by connecting the point where the user touched up and the point that touched down.
 Finally, by leaving only the pixels of the Bitmap inside the polygon, SomeView can provide a free crop function.
+
+## **RectCrop View**
+
+![rectCrop](https://user-images.githubusercontent.com/30641096/83941442-3df65980-a826-11ea-94c3-bf21b0e72cd5.png)
+
+* **RectCrop View는 이미지의 원하는 부분을 원본 손상 없이 Crop하는 기능을 지원합니다.
+--업데이트 예정--
