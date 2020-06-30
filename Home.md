@@ -8,3 +8,5 @@
 
 ### Demo Videos
 <iframe width="560" height="315" src="https://www.youtube.com/embed/HeCJ8irDXdg" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+[![Watch the video](https://i.imgur.com/vKb2F1B.png)](https://www.youtube.com/embed/HeCJ8irDXdg)
