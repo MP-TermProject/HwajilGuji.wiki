@@ -42,7 +42,7 @@ Active View can crop an image in a square shape. If you want to use a small part
 
 ## **Some View**
 ![image](https://user-images.githubusercontent.com/32592754/86132592-0e372a80-bb22-11ea-80b3-52d6ad529607.png)
-![image](https://user-images.githubusercontent.com/32592754/86132698-36268e00-bb22-11ea-888f-18177cc9b4ff.png)
+
 
 * **Free Crop** SomeView is a custom view that supports the ability to crop images freely.
 With the use of SomeView, 'HwajilGuji' can provide in-depth image editing beyond rotation and Rect Crop.
@@ -52,7 +52,7 @@ Finally, by leaving only the pixels of the Bitmap inside the polygon, SomeView c
 
 ## **RectCrop View**
 
-**![rectCrop](https://user-images.githubusercontent.com/30641096/83941442-3df65980-a826-11ea-94c3-bf21b0e72cd5.png)
+![rectCrop](https://user-images.githubusercontent.com/30641096/83941442-3df65980-a826-11ea-94c3-bf21b0e72cd5.png)
 
 * **RectCrop View는 이미지의 원하는 부분을 원본 손상 없이 Crop하는 기능을 지원합니다.
 --업데이트 예정--
