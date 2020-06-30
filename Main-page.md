@@ -1,16 +1,17 @@
 ## 1. Description
 
-The main purpose of this project is to create an app that will convert low quality photos to high resolution.
+The main purpose of this project is to create an app overall Image processing App
+- convert low quality photos to high resolution.
+- Edit Image
 
-Our app retrieves poor quality photos (such as pre-stored images or images taken through the camera) on the user's mobile device. The loaded image is transformed into an improved image through the pre-learned deep learning model of the app itself, without going through another device.
+Our app calls up bad-quality photos (such as pre-saved images or images taken through cameras) from users' mobile devices or uses pictures taken with cameras. The imported image can be transformed into an improved image through the deep learning model of the pre-learned app itself without going through other devices, and can be varied using the editing function of the app itself.
 
 ## 2. Key features
 
-Calibrate low-quality photos in high-definition through the application we made.
+We expanded and developed the topic in the Super Resolution app that we were going to create and created the Overall Image Processing App.
 
-> - We came up with this application because We wanted to change the stale pictures to high-definition more easily and easily.
-> - Scanning and uploading processes in a computer environment can be conveniently used in a mobile environment. 
-> - Apps with these technologies are rare, and the functions are poor, so the results are not good.
+We wanted to take a deeper look at the elements we learned in the mobile programming class in the project. Implementing deep learning in a simple mobile environment was a code that studied Java programming but was far from mobile programming. Due to this, the process of pre-processing has evolved from simple 'Super Resolution App' to 'Overall Image Processing App' including Super Resolution.
+
 
 ## 3. Technology used
 
@@ -42,8 +43,5 @@ Calibrate low-quality photos in high-definition through the application we made.
  - Github : https://github.com/201635848
  - E-mail : law9560@gmail.com
 </pre></code>
-<pre><code>Seo, dongik
- - UI programming
- - Github : https://github.com/DongIk97
- - E-mail : ikmin7373@naver.com
-</pre></code>
+
+***
