@@ -21,7 +21,16 @@ Launch the Load Image button to recall images in the storage on your smartphone.
 
 ---
 # 4. Image Processing
-## Active View
+## Active View & Some View
 Active View는 'HwajilGuji'가 'Active'한 Application으로 변할 수 있게 만들어 준 중심격의 Custom View입니다.
 이 View는 기본적으로 Gallery에서 이미지를 불러와 Base Image에 Paste할 수 있게 만들어줍니다.
-그리고 이 Sub Image들을 편집할 수 있는 기능을 제공함으로 사용자가 원하는 Image를 구성해줍니다.
+그리고 이 Sub Image들을 편집할 수 있는 기능을 Active View와 Some View에서 제공함으로 사용자가 원하는 Image를 구성해줍니다.
+
+아래는 사용 가능한 각 기능들과 그 기능들을 구현하기 위한 기술 목록입니다.
+
+*  College, Crop 
+*  Size Control
+*  Lotation
+*  Erase
+*  Transparency Control
+*  Object  SuperResolution
