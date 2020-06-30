@@ -41,8 +41,7 @@ Active View can crop an image in a square shape. If you want to use a small part
 ***
 
 ## **Some View**
-
-![CropFree](https://user-images.githubusercontent.com/30641096/83396734-656cb100-a437-11ea-90e1-98ee0e578025.png)
+![image](https://user-images.githubusercontent.com/32592754/86132592-0e372a80-bb22-11ea-80b3-52d6ad529607.png)
 
 * **Free Crop** SomeView is a custom view that supports the ability to crop images freely.
 With the use of SomeView, 'HwajilGuji' can provide in-depth image editing beyond rotation and Rect Crop.
