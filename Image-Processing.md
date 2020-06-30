@@ -51,5 +51,4 @@ Finally, by leaving only the pixels of the Bitmap inside the polygon, SomeView c
 
 ![image](https://user-images.githubusercontent.com/32592754/86132953-9f0e0600-bb22-11ea-94fb-06ac5713c394.png)
 
-* **RectCrop View는 이미지의 원하는 부분을 원본 손상 없이 Crop하는 기능을 지원합니다.
---업데이트 예정--
+* **Rect Crop** RectCrop View is a custom view that allows you to cut images into squares that you want.
