@@ -7,7 +7,7 @@ Technology & Key Features
 *** 
 
 # 2. Camera Action
-[!image](https://user-images.githubusercontent.com/32592754/86134520-b1893f00-bb24-11ea-989b-4a602f454bf7.png)
+<img src="https://user-images.githubusercontent.com/32592754/86134520-b1893f00-bb24-11ea-989b-4a602f454bf7.png"width="70%" height="70%" ></img>
 
 Permissions have been set for AndroidManifest to use the camera.
 In early implementations, when the camera was loaded with simple Intent, the image resolution was significantly reduced.
