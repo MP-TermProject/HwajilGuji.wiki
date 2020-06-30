@@ -8,7 +8,8 @@ This page covers various image processing included in the 'HwajilGuji project.
 ![image](https://user-images.githubusercontent.com/32592754/86132318-aed91a80-bb21-11ea-9257-f48b95e5160f.png)
 
 ## **Active View**
-![PPTPage](https://user-images.githubusercontent.com/30641096/83396612-348c7c00-a437-11ea-9609-09315904884d.png)
+
+![image](https://user-images.githubusercontent.com/32592754/86132436-d6c87e00-bb21-11ea-8ed1-681d419a9477.png)
 
 Active View is a centralized Custom View that made 'HwajilGuji' a 'Active' Application.
 This view basically allows you to load an image from the Gallery and paste it to the base image.
