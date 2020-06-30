@@ -7,7 +7,7 @@ Technology & Key Features
 *** 
 
 # 2. Camera Action
-<img src="https://user-images.githubusercontent.com/32592754/86134520-b1893f00-bb24-11ea-989b-4a602f454bf7.png"width="70%" height="70%" title="SR2" alt="sr2"></img>
+![cameraAction](https://user-images.githubusercontent.com/32592754/86134520-b1893f00-bb24-11ea-989b-4a602f454bf7.png)
 
 Permissions have been set for AndroidManifest to use the camera.
 In early implementations, when the camera was loaded with simple Intent, the image resolution was significantly reduced.
@@ -15,7 +15,7 @@ So we chose to create a temporary file when we took pictures with our camera and
 This approach does not actually create an image in the repository, but only when you finish editing and save it at the end.
 
 # 3. Gallery Action
-[!image](https://user-images.githubusercontent.com/32592754/86134525-b2ba6c00-bb24-11ea-9980-8885e1b283c1.png)
+![galleryAction](https://user-images.githubusercontent.com/32592754/86134525-b2ba6c00-bb24-11ea-9980-8885e1b283c1.png)
 
 Launch the Load Image button to recall images in the storage on your smartphone. For this purpose, I set the permissions on AndroidMainfest just like the camera.
 
