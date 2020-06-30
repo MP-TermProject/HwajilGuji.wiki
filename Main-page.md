@@ -28,16 +28,18 @@ We wanted to take a deeper look at the elements we learned in the mobile program
 
 <pre><code>Kim, jeongmin
  - Made Deep Learning part
+ - Made Processing Image Part
  - Github : https://github.com/kjm04175
  - E-mail : kjm04175@naver.com
 </pre></code>
 <pre><code>Lee, chaehyeon
- - Apply module on android
+ - UI Design & Programming
  - Manage Github
  - Github : https://github.com/chlee1001
  - E-mail : chlee1001@naver.com
 </pre></code>
 <pre><code>Jang, hwijun
+ - SNS Share Part
  - APP structure design
  - Documentation (wiki, proposal, final report, presentation)
  - Github : https://github.com/201635848
