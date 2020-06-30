@@ -52,6 +52,7 @@ Finally, by leaving only the pixels of the Bitmap inside the polygon, SomeView c
 
 ## **RectCrop View**
 
+![image](https://user-images.githubusercontent.com/32592754/86132953-9f0e0600-bb22-11ea-94fb-06ac5713c394.png)
 ![rectCrop](https://user-images.githubusercontent.com/30641096/83941442-3df65980-a826-11ea-94c3-bf21b0e72cd5.png)
 
 * **RectCrop View는 이미지의 원하는 부분을 원본 손상 없이 Crop하는 기능을 지원합니다.
