@@ -33,4 +33,4 @@ Active View는 'HwajilGuji'가 'Active'한 Application으로 변할 수 있게 �
 *  Lotation - _View, Canvas_
 *  Erase - _Canvas_
 *  Transparency Control - _Canvas-Trasparent_
-*  Object SuperResolution - Also same our SuperResolution
+*  Object SuperResolution - _Also same our SuperResolution_
