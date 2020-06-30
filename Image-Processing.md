@@ -31,12 +31,9 @@ and according to the movement Set the angle of rotation by calculating the vecto
 Active View can enlarge the image up to twice the size.
 In this process, ScaleGestureDetector is used, and the center of rotation and image truncation are prevented by expanding the layout Param itself rather than canvas.
 
-* **Image Alpha(Yet)**
-You can adjust the transparency of the image inside the Active View.  manipulate the canvas, manipulate the image itself,  manipulate the view, etc.
-We will try different directions and choose a method that does not compromise existing functionality.
+* **Image Transparent**
+Active View can adjust the internal image transparency. This was implemented using Canvas' Transparent function.
 
-* **Image Crop(Yet)**
-Active View can crop an image in a square shape. If you want to use a small part of an image in a gallery as a Sub Image, you may face resolution problems. To solve this problem, we will provide Super Resolution Solution and Image Crop function to improve the resolution of the desired part.
 
 ***
 
@@ -53,7 +50,6 @@ Finally, by leaving only the pixels of the Bitmap inside the polygon, SomeView c
 ## **RectCrop View**
 
 ![image](https://user-images.githubusercontent.com/32592754/86132953-9f0e0600-bb22-11ea-94fb-06ac5713c394.png)
-![rectCrop](https://user-images.githubusercontent.com/30641096/83941442-3df65980-a826-11ea-94c3-bf21b0e72cd5.png)
 
 * **RectCrop View는 이미지의 원하는 부분을 원본 손상 없이 Crop하는 기능을 지원합니다.
 --업데이트 예정--
