@@ -7,6 +7,5 @@
 ### 이 새는 [화질구지](https://github.com/MP-TermProject/SuperResolution/wiki/Main-page) 이다.
 
 ### Demo Videos
-<iframe width="560" height="315" src="https://www.youtube.com/embed/HeCJ8irDXdg" frameborder="0" allowfullscreen></iframe>
 
 [![Video Label](https://user-images.githubusercontent.com/2025813/86069913-41dc6b00-bab6-11ea-8028-6f0909dbe935.png)](https://youtu.be/HeCJ8irDXdg)
