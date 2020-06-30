@@ -2,7 +2,7 @@
 
 The main purpose of this project is to create an app overall Image processing App
 - convert low quality photos to high resolution.
-- Edit Image
+- edit image
 
 Our app calls up bad-quality photos (such as pre-saved images or images taken through cameras) from users' mobile devices or uses pictures taken with cameras. The imported image can be transformed into an improved image through the deep learning model of the pre-learned app itself without going through other devices, and can be varied using the editing function of the app itself.
 
