@@ -9,4 +9,4 @@
 ### Demo Videos
 <iframe width="560" height="315" src="https://www.youtube.com/embed/HeCJ8irDXdg" frameborder="0" allowfullscreen></iframe>
 
-[![Watch the video](https://i.imgur.com/vKb2F1B.png)](https://www.youtube.com/embed/HeCJ8irDXdg)
+[![Video Label](http://img.youtube.com/vi/uLR1RNqJ1Mw/0.jpg)](https://youtu.be/HeCJ8irDXdg)
