@@ -20,9 +20,9 @@ We expanded and developed the topic in the Super Resolution app that we were goi
 
 We wanted to take a deeper look at the elements we learned in the mobile programming class in the project. Implementing deep learning in a simple mobile environment was a code that studied Java programming but was far from mobile programming. Due to this, the process of pre-processing has evolved from simple 'Super Resolution App' to 'Overall Image Processing App' including Super Resolution.
 
-[Image Processing](https://github.com/MP-TermProject/HwajilGuji/wiki/Image-Processing)
+## [Image Processing](https://github.com/MP-TermProject/HwajilGuji/wiki/Image-Processing)
 
-[Super Resolution](https://github.com/MP-TermProject/HwajilGuji/wiki/Super-Resolution)
+## [Super Resolution](https://github.com/MP-TermProject/HwajilGuji/wiki/Super-Resolution)
 
 
 ## 3. Technology used
